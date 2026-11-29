@@ -170,7 +170,6 @@ summary {
   font-weight: 550;
   line-height: 1.5;
   white-space: nowrap;
-  transition: opacity 0.15s;
 }
 .btn-primary {
   background: var(--action);

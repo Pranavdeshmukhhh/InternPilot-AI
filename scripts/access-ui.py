@@ -181,6 +181,11 @@ try:
         for route in ["/terms", "/login"]:
             for theme in ["light", "dark"]:
                 f.goto(BASE + route)
+                if route == "/login":
+                    # Wait for /health-gated submit button to enable so axe inspects active contrast, not loading fade.
+                    expect(
+                        f.get_by_role("button", name="Sign in", exact=True)
+                    ).to_be_enabled()
                 f.get_by_label("Color theme", exact=True).select_option(theme)
                 f.evaluate(axe)
                 violations = f.evaluate(
