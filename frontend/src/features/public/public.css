@@ -886,9 +886,7 @@
   font-size: 13px;
   line-height: 1.5;
   color: var(--text-secondary);
-  transition:
-    color 180ms ease,
-    transform 180ms ease;
+  transition: transform 180ms ease;
 }
 .legal-index a span {
   font-size: 10px;
